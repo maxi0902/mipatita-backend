@@ -12,9 +12,9 @@ import lombok.NoArgsConstructor;
 public class LoginRequest {
 
     @NotBlank(message = "El correo es obligatorio.")
-    @Email(message = "El correo no tiene un formato valido.")
+    @Email(message = "El correo no tiene un formato válido.")
     private String correo;
 
-    @NotBlank(message = "La contrasena es obligatoria.")
+    @NotBlank(message = "La contraseña es obligatoria.")
     private String password;
 }
