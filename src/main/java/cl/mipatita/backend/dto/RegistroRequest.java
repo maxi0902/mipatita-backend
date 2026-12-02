@@ -15,16 +15,16 @@ import lombok.NoArgsConstructor;
 public class RegistroRequest {
 
     @NotBlank(message = "El nombre es obligatorio.")
-    @Size(max = 80, message = "El nombre no puede tener mas de 80 caracteres.")
+    @Size(max = 80, message = "El nombre no puede tener más de 80 caracteres.")
     private String nombre;
 
     @NotBlank(message = "El correo es obligatorio.")
-    @Email(message = "El correo no tiene un formato valido.")
-    @Size(max = 100, message = "El correo no puede tener mas de 100 caracteres.")
+    @Email(message = "El correo no tiene un formato válido.")
+    @Size(max = 100, message = "El correo no puede tener más de 100 caracteres.")
     private String correo;
 
-    @NotBlank(message = "La contrasena es obligatoria.")
-    @Size(min = 8, max = 64, message = "La contrasena debe tener entre 8 y 64 caracteres.")
-    @Pattern(regexp = "^(?=.*[A-Za-z])(?=.*\\d).+$", message = "La contrasena debe tener letras y numeros.")
+    @NotBlank(message = "La contraseña es obligatoria.")
+    @Size(min = 8, max = 64, message = "La contraseña debe tener entre 8 y 64 caracteres.")
+    @Pattern(regexp = "^(?=.*[A-Za-z])(?=.*\\d).+$", message = "La contraseña debe tener letras y números.")
     private String password;
 }

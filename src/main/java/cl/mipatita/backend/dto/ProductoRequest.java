@@ -22,15 +22,15 @@ import lombok.NoArgsConstructor;
 public class ProductoRequest {
 
     @NotBlank(message = "El nombre es obligatorio.")
-    @Size(max = 100, message = "El nombre no puede tener mas de 100 caracteres.")
+    @Size(max = 100, message = "El nombre no puede tener más de 100 caracteres.")
     private String nombre;
 
-    @NotBlank(message = "La categoria es obligatoria.")
-    @Size(max = 60, message = "La categoria no puede tener mas de 60 caracteres.")
+    @NotBlank(message = "La categoría es obligatoria.")
+    @Size(max = 60, message = "La categoría no puede tener más de 60 caracteres.")
     private String categoria;
 
-    @NotBlank(message = "La descripcion es obligatoria.")
-    @Size(max = 500, message = "La descripcion no puede tener mas de 500 caracteres.")
+    @NotBlank(message = "La descripción es obligatoria.")
+    @Size(max = 500, message = "La descripción no puede tener más de 500 caracteres.")
     private String descripcion;
 
     @NotNull(message = "El precio es obligatorio.")
@@ -40,8 +40,8 @@ public class ProductoRequest {
     @NotBlank(message = "La imagen es obligatoria.")
     private String imagen;
 
-    @NotBlank(message = "La seccion es obligatoria.")
-    @Pattern(regexp = "cachorros|adultos", message = "La seccion debe ser cachorros o adultos.")
+    @NotBlank(message = "La sección es obligatoria.")
+    @Pattern(regexp = "cachorros|adultos", message = "La sección debe ser cachorros o adultos.")
     private String seccion;
 
     /** Si no viene, se toma como false. */
