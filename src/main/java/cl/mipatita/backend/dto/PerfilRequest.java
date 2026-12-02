@@ -14,12 +14,12 @@ import lombok.NoArgsConstructor;
 public class PerfilRequest {
 
     @NotBlank(message = "El nombre es obligatorio.")
-    @Size(max = 80, message = "El nombre no puede tener mas de 80 caracteres.")
+    @Size(max = 80, message = "El nombre no puede tener más de 80 caracteres.")
     private String nombre;
 
-    @Pattern(regexp = "^$|^\\+?[0-9 ]{8,15}$", message = "El telefono debe tener entre 8 y 15 numeros.")
+    @Pattern(regexp = "^$|^\\+?[0-9 ]{8,15}$", message = "El teléfono debe tener entre 8 y 15 números.")
     private String telefono;
 
-    @Size(max = 150, message = "La direccion no puede tener mas de 150 caracteres.")
+    @Size(max = 150, message = "La dirección no puede tener más de 150 caracteres.")
     private String direccion;
 }

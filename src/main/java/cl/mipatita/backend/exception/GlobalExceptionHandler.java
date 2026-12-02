@@ -44,6 +44,6 @@ public class GlobalExceptionHandler {
     /** 401: correo o contrasena incorrectos. No se dice cual de los dos fallo. */
     @ExceptionHandler(BadCredentialsException.class)
     public ResponseEntity<Map<String, Object>> credenciales(BadCredentialsException ex) {
-        return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(Map.of("mensaje", "Correo o contrasena incorrectos."));
+        return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(Map.of("mensaje", "Correo o contraseña incorrectos."));
     }
 }
